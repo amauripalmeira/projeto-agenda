@@ -2,6 +2,8 @@ python -m venv venv
 . venv/bin/activate
 pip install django
 django-admin startproject project .
+pythom manage.py runserver 
+python manage.py startaap contact
 
 git config --global user.name 'Seu nome'
 git config --global user.email 'seu_email@gmail.com'
