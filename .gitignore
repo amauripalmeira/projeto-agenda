@@ -1,0 +1,53 @@
+# --- Django / Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Banco local
+db.sqlite3
+
+# --- Virtualenv ---
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+
+# --- Ferramentas / caches ---
+*.egg-info/
+.eggs/
+.dist-info/
+build/
+dist/
+downloads/
+wheels/
+.mypy_cache/
+.pytest_cache/
+.coverage*
+.cache
+.hypothesis/
+.tox/
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDEs ---
+# VS Code
+.vscode/
+# PyCharm / IntelliJ
+.idea/
+*.iws
+out/
+
+# --- Outros ---
+*.bak
+.Python
+site/
+sftp-config.json
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
